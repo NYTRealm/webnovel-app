@@ -6,8 +6,11 @@
 - [x] Scaffold the Project
 	<!-- Project scaffold completed: files created in project root and app dir -->
 
-- [ ] Customize the Project
-	<!-- Pending: additional feature implementations or changes from user -->
+- [x] Initialize Git repository and create initial commit
+	<!-- Git initialized locally with main branch and initial commit -->
+
+- [x] Customize the Project
+	<!-- Basic customization completed: added RSS, search APIs, env check script, tests, contributing, and license -->
 
 - [ ] Install Required Extensions
 	<!-- No VS Code extensions required by default -->
@@ -15,8 +18,8 @@
 - [ ] Compile the Project
 	<!-- Pending: dependencies installation (Node/pnpm required) -->
 
-- [ ] Create and Run Task
-	<!-- Optional: tasks.json for dev server -->
+- [x] Create and Run Task
+	<!-- tasks.json added at .vscode/tasks.json to run the dev server -->
 
 - [ ] Launch the Project
 	<!-- Pending: run dev server locally after installing dependencies -->
